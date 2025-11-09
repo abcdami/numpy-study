@@ -32,3 +32,12 @@ print(f"Batch std shape: {batch_std.shape}")
 # 5. Batch normalization
 batch_normalized = (normalized_images - batch_mean) / (batch_std + 1e-8)
 print(f"After batch norm: mean={np.mean(batch_normalized):.6f}, std={np.std(batch_normalized):.6f}")
+
+
+print("\n=== Tensor Mastery Checklist ===")
+print("✅ 0D (Scalar): Loss values, learning rates")  
+print("✅ 1D (Vector): Features, biases, probability distributions")
+print("✅ 2D (Matrix): Weights, batch data") 
+print("✅ 3D: Grayscale image batches")
+print("✅ 4D: Color image batches")
+print("✅ Transformations: Preprocessing, normalization, reshaping")
